@@ -7,7 +7,7 @@
 * [Отто](https://github.com/Alienjob/The-order-of-the-snow-white-griffin/wiki/Битва-под-Гринестом)
 * [Тулий](https://github.com/Alienjob/The-order-of-the-snow-white-griffin/wiki/Битва-под-Гринестом)
 
-Летопись
+[Летопись](https://github.com/Alienjob/The-order-of-the-snow-white-griffin/wiki/Летопись)
 
 * [Битва под Гринестом](https://github.com/Alienjob/The-order-of-the-snow-white-griffin/wiki/Битва-под-Гринестом)
 * [Освобождение Арфиста](https://github.com/Alienjob/The-order-of-the-snow-white-griffin/wiki/Освобождение-Арфиста)
